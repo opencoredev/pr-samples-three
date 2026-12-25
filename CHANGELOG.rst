@@ -6,6 +6,8 @@ Changelog
 
 Features:
 
+- Add ``validate.And`` ([ref]).
+  Thanks [ref] for the suggestion.
 - Let ``Field``s be accessed by name as ``Schema`` attributes ([ref]).
 
 Other changes:
