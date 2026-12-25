@@ -3,6 +3,8 @@ Change Log
 
 ## Unreleased
 
+* Fix: Support delegates on anonymous classes. ([ref])
+
 ## Version 2.0.0
 
 Thanks to [a contributor][brokenhappy], [a contributor][tajobe], [a contributor][niyajali],
