@@ -83,8 +83,9 @@ Unreleased
     This is enabled by default. [ref]
 -   Add HTTP 103, 208, 306, 425, 506, 508, and 511 to the list of status
     codes. [ref]
--   Add an ``update`` method to the ``Headers`` data structure.
-    [ref]
+-   Add ``update``, ``setlist``, and ``setlistdefault`` methods to the
+    ``Headers`` data structure. ``extend`` method can take ``MultiDict``
+    and kwargs. [ref]
 -   The development server accepts paths that start with two slashes,
     rather than stripping off the first path segment. [ref]
 
