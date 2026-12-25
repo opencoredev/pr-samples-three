@@ -63,6 +63,7 @@
 * [[ref]]([ref]): Make `use`, `http_basic`, callbacks and `rescue_from` reach every route of their scope, including those declared above them - a contributor.
 * [[ref]]([ref]): Keep a namespace to the `version`, `format`, `prefix` and other settings declared above it - a contributor.
 * [[ref]]([ref]): Raise `ArgumentError` when a `values` Proc needs more than one argument - a contributor.
+* [[ref]]([ref]): Keep what a mounted API's superclass declares, such as its helpers, callbacks and `prefix` - a contributor.
 * Your contribution here.
 
 ### 4.1.0 (2026-10-31)
