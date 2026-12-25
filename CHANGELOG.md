@@ -13,6 +13,7 @@ All notable changes to MiniJinja are documented here.
 * Allow `isize` as argument type.  [ref]
 * MiniJinja now correctly handles `\x` escape sequences in strings
   as well as octals.  [ref]
+* Added a new `|chain` filter.  [ref]
 
 ## 2.10.2
 
